@@ -1,0 +1,33 @@
+export interface Account {
+  accountBalance?: string;
+  accountBranchCode?: string;
+  accountCategory?: string;
+  accountChecker?: string;
+  accountClass?: string;
+  accountCreatedAt?: string;
+  accountCurrencyCode?: string;
+  accountCustomerId?: string;
+  accountDailyCredit?: string;
+  accountDailyDebit?: string;
+  accountEndDate?: string;
+  accountGlLevel2Code?: string;
+  accountId?: number;
+  accountInterest?: string;
+  accountInterestRate?: string;
+  accountLienAmount?: string;
+  accountMaker?: string;
+  accountMonthlyCredit?: string;
+  accountMonthlyDebit?: string;
+  accountName?: string;
+  accountNumber?: string;
+  accountParent?: string;
+  accountPenalty?: string;
+  accountPnd?: string;
+  accountStatus?: string;
+  accountSync?: string;
+  accountSyncAttempt?: number;
+  accountSyncFailureReason?: string;
+  accountTotalCredit?: string;
+  accountTotalDebit?: string;
+  accountUpdatedAt?: string;
+}
